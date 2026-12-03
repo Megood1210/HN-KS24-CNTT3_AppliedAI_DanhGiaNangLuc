@@ -2,8 +2,8 @@
 
 Họ tên: Lê Hoàng Xuân Vinh
 Mã sinh viên: PTIT-HN-227
-Lớp: HN-Ks24-CNTT3
-Repository: 
+Lớp: HN-KS24-CNTT3
+Repository: https://github.com/Megood1210/HN-KS24-CNTT3_AppliedAI_DanhGiaNangLuc
 Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot):
 
 ## 1. Nhật ký dùng AI (Mục 4.4 – tối thiểu 5 dòng, mỗi dòng đủ 4 cột)
